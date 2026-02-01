@@ -1,0 +1,43 @@
+{
+  "Navbar": {
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects"
+  },
+  "Home": {
+    "title": "Hello, I'm a Jung TaeWon.",
+    "description": "I build accessible and user-friendly web experiences.",
+    "viewProjects": "View Projects",
+    "aboutMe": "About Me"
+  },
+  "About": {
+    "title": "About Me",
+    "resumeButton": "Download Resume",
+    "experienceTitle": "Experience",
+    "skillsTitle": "Skills",
+    "interestsTitle": "Interests"
+  },
+  "Projects": {
+    "title": "Projects",
+    "description": "A collection of projects I've worked on.",
+    "viewDetails": "View Details",
+    "status": {
+      "completed": "Completed",
+      "inProgress": "In Progress"
+    },
+    "labels": {
+      "back": "Back to Projects",
+      "background": "Background & Purpose",
+      "problem": "Problem & Pain Points",
+      "solution": "Solution & Features",
+      "challenges": "Technical Challenges",
+      "learned": "Learned & Improvements",
+      "role": "Role",
+      "timeline": "Timeline",
+      "teamSize": "Team Size",
+      "visit": "Visit Website",
+      "github": "View on GitHub",
+      "outcome": "Outcome"
+    }
+  }
+}

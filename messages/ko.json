@@ -1,0 +1,43 @@
+{
+  "Navbar": {
+    "home": "홈",
+    "about": "소개",
+    "projects": "프로젝트"
+  },
+  "Home": {
+    "title": "안녕하세요, 정태원입니다.",
+    "description": "접근성 높고, 유저 친화적인 웹 경험을 만듭니다.",
+    "viewProjects": "프로젝트 보기",
+    "aboutMe": "저에 대해"
+  },
+  "About": {
+    "title": "소개",
+    "resumeButton": "이력서 다운로드",
+    "experienceTitle": "경력",
+    "skillsTitle": "기술 스택",
+    "interestsTitle": "관심사"
+  },
+  "Projects": {
+    "title": "프로젝트",
+    "description": "제가 작업한 프로젝트 모음입니다.",
+    "viewDetails": "상세 보기",
+    "status": {
+      "completed": "완료",
+      "inProgress": "진행중"
+    },
+    "labels": {
+      "back": "목록으로 돌아가기",
+      "background": "기획 배경 & 목적",
+      "problem": "문제점 & 불편했던 점",
+      "solution": "해결 방법 & 주요 기능",
+      "challenges": "기술적 고민",
+      "learned": "배운 점 & 개선할 점",
+      "role": "역할",
+      "timeline": "기간",
+      "teamSize": "팀 규모",
+      "visit": "웹사이트 방문",
+      "github": "GitHub에서 보기",
+      "outcome": "성과"
+    }
+  }
+}
