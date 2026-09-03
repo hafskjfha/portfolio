@@ -48,14 +48,14 @@ export const PERSONAL_INFO: PersonalInfo = {
       experiences: [
         
       ],
-      interestsDescription: "When I'm not coding, I stay active and sharp by playing table tennis, chess, and video games.",
+      interestsDescription: "When I'm not coding, I stay active and sharp by playing table tennis, chess, and video games. I also enjoy competitive programming and problem-solving, constantly honing my skills by tackling algorithmic challenges.",
     },
     ko: {
       aboutDescription: "사용자 친화적인 애플리케이션을 만드는 데 중점을 둔 열정적인 개발자입니다. 새로운 기술을 배우고 복잡한 문제를 해결하는 것을 좋아합니다.",
       experiences: [
         
       ],
-      interestsDescription: "코딩을 하지 않을 때는 게임, 탁구, 체스를 즐깁니다.",
+      interestsDescription: "코딩을 하지 않을 때는 게임, 탁구, 체스를 즐깁니다. 또한 평소에 경쟁프로그래밍/문제해결을 즐기며, 알고리즘 문제를 풀고 있습니다.",
     }
   }
 };

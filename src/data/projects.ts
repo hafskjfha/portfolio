@@ -30,7 +30,8 @@ export const PROJECTS: Project[] = [
         technicalChallenges: [
           "효율적인 글자조각 조합 알고리즘 구현",
           "대용량 단어장 파일의 빠른 처리 및 관리",
-          "많은 단어를 표시할때 가상화와 목차 연결"
+          "많은 단어를 표시할때 가상화와 목차 연결",
+          "최소 비용으로 운영하기 위한 전략 수립"
         ],
         outcome: "끄코 유틸은 끄투코리아 플레이어들에게 필수적인 도구로 자리잡았으며, 게임 경험을 크게 향상시켰습니다. 사용자들은 글자조각 조합기와 단어장 관리 기능을 통해 게임 내에서 더 나은 성과를 거두고 있습니다.",
         learned: [
@@ -38,7 +39,8 @@ export const PROJECTS: Project[] = [
           "대용량 데이터 처리 및 관리 방법",
           "사용자 경험(UX) 향상을 위한 인터페이스 디자인",
           "JWT 인증 기술 및 PostgreSQL의 RLS",
-          "NEXT.js의 여러 기능들 활용법"
+          "NEXT.js의 여러 기능들 활용법",
+          "상황에 맞는 기술 스택 선택 및 적용 방법"
         ]
       },
       en: {
@@ -49,7 +51,7 @@ export const PROJECTS: Project[] = [
           "Difficulty in easily using the Kkutu Korea letter fragment combination system",
           "Cumbersome management of large word text files for in-game use",
           "Difficulty in finding available words in Kkutu Korea",
-          "Lack of various other utility tools"
+          "Lack of various other utility tools",
         ],
         solutionFeatures: [
           "Letter Fragment Combiner: Generates possible word combinations when users input letter fragments",
@@ -60,7 +62,8 @@ export const PROJECTS: Project[] = [
         technicalChallenges: [
           "Implementing efficient letter fragment combination algorithms",
           "Fast processing and management of large wordbook files",
-          "Virtualization and Table of Contents linking for displaying large lists of words"
+          "Virtualization and Table of Contents linking for displaying large lists of words",
+          "Developing strategies for cost-effective operation"
         ],
         outcome: "Kkuko Utils has established itself as an essential tool for Kkutu Korea players, significantly improving the gaming experience. Users are achieving better results in the game through the letter fragment combiner and wordbook management functions.",
         learned: [
@@ -68,7 +71,8 @@ export const PROJECTS: Project[] = [
           "Large-scale data processing and management methods",
           "Interface design for User Experience (UX) improvement",
           "JWT authentication technology and PostgreSQL RLS",
-          "How to utilize various Next.js features"
+          "How to utilize various Next.js features",
+          "Selecting and applying the appropriate technology stack for different situations"
         ]
       }
     }
