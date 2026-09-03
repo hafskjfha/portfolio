@@ -15,7 +15,8 @@
     "resumeButton": "Download Resume",
     "experienceTitle": "Experience",
     "skillsTitle": "Skills",
-    "interestsTitle": "Interests"
+    "interestsTitle": "Interests",
+    "profilesTitle": "Profiles"
   },
   "Projects": {
     "title": "Projects",

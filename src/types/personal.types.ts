@@ -10,6 +10,12 @@ export interface SkillCategory {
   items: Skill[];
 }
 
+export interface ExternalProfile {
+  platform: string;
+  username: string;
+  url: string;
+}
+
 export interface PersonalInfo {
   name: string;
   role: string;
@@ -20,6 +26,7 @@ export interface PersonalInfo {
     email: string;
   };
   skills: SkillCategory[];
+  profiles: ExternalProfile[];
   content: Record<Language, {
     aboutDescription: string;
     experiences: {

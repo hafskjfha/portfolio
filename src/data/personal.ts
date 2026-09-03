@@ -42,6 +42,18 @@ export const PERSONAL_INFO: PersonalInfo = {
       ]
     }
   ],
+  profiles: [
+    {
+      platform: "Codeforces",
+      username: "jtw7913",
+      url: "https://codeforces.com/profile/jtw7913"
+    },
+    {
+      platform: "AtCoder",
+      username: "jtw7913",
+      url: "https://atcoder.jp/users/jtw7913"
+    }
+  ],
   content: {
     en: {
       aboutDescription: "I am a passionate developer dedicated to building user-friendly applications. I enjoy mastering new technologies and tackling complex challenges.",

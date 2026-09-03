@@ -15,7 +15,8 @@
     "resumeButton": "이력서 다운로드",
     "experienceTitle": "경력",
     "skillsTitle": "기술 스택",
-    "interestsTitle": "관심사"
+    "interestsTitle": "관심사",
+    "profilesTitle": "프로필"
   },
   "Projects": {
     "title": "프로젝트",

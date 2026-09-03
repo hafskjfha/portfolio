@@ -2,7 +2,7 @@
 
 import { useTranslations } from 'next-intl';
 import { Button } from "@/components/ui/button";
-import { Github, Linkedin, Mail, FileText } from "lucide-react";
+import { ExternalLink, Github, Linkedin, Mail, FileText } from "lucide-react";
 import { PERSONAL_INFO } from "@/data/personal";
 import { useLocale } from 'next-intl';
 
@@ -103,6 +103,28 @@ export default function AboutPage() {
         <p className="text-muted-foreground">
           {content.interestsDescription}
         </p>
+      </section>
+
+      {/* External Profiles Section */}
+      <section className="space-y-4">
+        <h2 className="text-2xl font-bold">{t('profilesTitle')}</h2>
+        <div className="grid gap-4 sm:grid-cols-2">
+          {info.profiles.map((profile) => (
+            <a
+              key={`${profile.platform}-${profile.username}`}
+              href={profile.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group flex items-center justify-between rounded-lg border bg-card px-5 py-4 shadow-sm transition-colors hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+            >
+              <span className="space-y-1">
+                <span className="block font-semibold">{profile.platform}</span>
+                <span className="block text-sm text-muted-foreground">{profile.username}</span>
+              </span>
+              <ExternalLink className="h-4 w-4 text-muted-foreground transition-colors group-hover:text-foreground" />
+            </a>
+          ))}
+        </div>
       </section>
     </div>
   );
